@@ -1,0 +1,85 @@
+Website Plan Template 
+1. Planned Pages (Site Map Draft) 
+The site will include seven pages, each accessible through a navigation menu.
+Homepage (index.html)
+•	My image or avatar
+•	A short explanation of why I took this course
+•	Links to all resource pages
+Using the Code Editor (editor.html)
+•	Overview of code editors
+•	At least one resource link (VS Code tutorial)
+HTML Semantic Elements (sematic-elements.html)
+•	Explanation of semantic structure
+•	At least one resource
+CSS Layout (css-layout.html)
+•	Overview of layout techniques: Flexbox, Grid
+•	At least one resource link
+CSS Responsive Design (css-responsive.html)
+•	Explanation of responsive design principles
+•	At least one resource link
+Accessibility (accessibility.html)
+•	Principles of accessible web design
+•	At least one resource link
+HTML & CSS Validation (validation.html)
+•	Importance of code validation
+•	Links to validators
+
+2. Content Details for Each Page 
+The purpose of this website is to provide a collection of helpful resources that I used through my web design course that can be helpful to students taking an introductory web design course. Each page will focus on a different topic that supported my learning for this course.
+3. Planned Media & Assets 
+List any images, icons, videos, tables, or forms you plan to include. 
+• Images: ____________yes____________________________________ 
+• Icons: _________________________________________________ 
+• Videos (optional): ____________yes___________________________ 
+• Tables or Lists: ___________________yes_______________________ 
+• Forms (e.g., contact form): ________________________________ 
+4. Navigation Plan 
+A navigation bar will appear on all pages containing links to:
+•	Home
+•	Editor
+•	HTML
+•	CSS Layout
+•	CSS Responsive
+•	Accessibility
+•	Validation
+
+5. Accessibility Considerations 
+Answer briefly: 
+1. What images will need alt text? 
+ Probably all of them.
+2. How will you structure your headings (H1, H2, H3) on each page? 
+H1:
+•	The main title of the page 
+•	Each page has only one H1, placed at the top under the header/navigation.
+H2:
+•	Used for major sections of content on the page.
+Examples:
+o	“What This Topic Covers”
+o	“Helpful Resources”
+H3:
+•	Used for sub-sections inside an H2 section.
+Examples:
+o	Specific resource descriptions
+o	Subtopics like “Flexbox” or “Grid” under CSS Layout
+o	Smaller explanations within accessibility or responsive design pages
+
+3. Will you use color combinations that meet contrast guidelines? 
+☐ Yes ☐ Working on it 
+ 
+6. File and Folder Plan 
+project-folder
+•	index.html
+•	pages
+o	editor.html
+o	html.html
+o	css-layout.html
+o	css-responsive.html
+o	accessibility.html
+o	validation.html
+•	css
+o	style.css
+•	img
+o	avatar.jpg
+
+7. Code Validation 
+I will use W3C HTML Validator, W3C CSS Validator, and Web Accessibility Evaluation tool to check my pages to make sure they are free of errors. 
